@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist-server",
+    "rootDir": ".",
+    "types": ["node"],
+    "lib": ["ES2020"]
+  },
+  "include": ["server/**/*.ts", "src/domain/**/*.ts"],
+  "exclude": [
+    "server/**/*.spec.ts",
+    "src/**/*.spec.ts",
+    "node_modules",
+    "dist",
+    "dist-server"
+  ]
+}
